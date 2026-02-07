@@ -1,0 +1,111 @@
+# ===== Bash / Shell =====
+
+# Logs
+*.log
+logs/
+log/
+
+# Temporales / backups de editores
+*~
+*.swp
+*.swo
+*.tmp
+*.bak
+*.old
+*.orig
+
+# Archivos de macOS
+.DS_Store
+
+# Archivos de Windows
+Thumbs.db
+Desktop.ini
+
+# Entornos y secrets comunes
+.env
+.env.*
+!.env.example
+
+# Salidas típicas de scripts
+output/
+out/
+tmp/
+temp/
+
+# Archivos generados
+*.pid
+
+# SSH keys / credenciales por accidente
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+*.pem
+*.key
+*.crt
+
+# Carpeta de herramientas locales
+tools/
+vendor/
+
+
+# ===== Python =====
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Packaging
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Unit test / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+
+# Mypy / type checking
+.mypy_cache/
+.pyre/
+.pytype/
+
+# Ruff
+.ruff_cache/
+
+# Logs
+*.log
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+
